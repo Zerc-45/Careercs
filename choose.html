@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Создание профиля</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span class="badge">СТАРТ</span></div>
+  <h1>Создание профиля</h1>
+  
+  <p class="dim">Это имя и аватар будут видны во всех четырёх сезонах — в диалогах, в профилях и на табло.</p>
+  <h2>Ник</h2>
+  <input type="text" id="nick" placeholder="Введи ник…" maxlength="16">
+  <h2>Аватар</h2>
+  <div class="avas">
+    <div class="avaopt" data-ava="🦊">🦊</div>
+    <div class="avaopt" data-ava="🐺">🐺</div>
+    <div class="avaopt" data-ava="🦁">🦁</div>
+  </div>
+  <div class="btns">
+    <a class="btn primary" href="#" id="save">Сохранить и начать</a>
+  </div>
+<script>
+var picked = '🦊';
+document.querySelectorAll('.avaopt').forEach(function(el){
+  el.addEventListener('click', function(){
+    document.querySelectorAll('.avaopt').forEach(function(x){ x.classList.remove('sel'); });
+    el.classList.add('sel'); picked = el.dataset.ava;
+  });
+});
+document.getElementById('save').addEventListener('click', function(e){
+  e.preventDefault();
+  var n = document.getElementById('nick').value.trim() || 'fane';
+  try{ localStorage.setItem('cs2profile', JSON.stringify({nick:n, ava:picked})); }catch(err){}
+  location.href = 's1_00.html';
+});
+</script>
+
+  <div class="btns">
+      <a class="btn primary" href="profile.html">Посмотреть профиль</a>
+    </div>
+  
+</div>
+<script src="char.js"></script>
+</body>
+</html>
