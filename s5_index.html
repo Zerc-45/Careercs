@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сезон 5 · Тир-1</title>
+<link rel="stylesheet" href="s5.css">
+</head>
+<body>
+<div class="wrap">
+<h1>Сезон 5 · Тир-1</h1><div class="meta">Более часа геймплея: 21 сцена, 4 мини-игры, 3 тир-1 клуба, Fall Open, RMR и Мейджор.</div><div class="scene">Ты выиграл первый мейджор. Мир запомнил твоё имя. Но в тир-1 нельзя стоять на месте: новый сезон, новые клубы, новый мейджор.</div><a class="btn" href="s5_01.html">▶ Начать сезон</a><h2>Мини-игры сезона</h2><div><span class="tag">⚡ Реакция ×3</span> <span class="tag">🎯 Аим ×3</span> <span class="tag">🧠 Квиз ×2</span></div><h2>Прогресс</h2><div class="stat" id="progress"></div><script>
+(function(){
+  var s={};try{s=JSON.parse(localStorage.getItem('s5stats')||'{}')}catch(e){}
+  var n=0;if(s.done_1)n++;if(s.conf)n++;
+  document.getElementById('progress').textContent = s.major_champion ? 'Статус: чемпион мейджа 🏆' : (s5team() ? 'Клуб: '+s5team() : 'Сезон не начат');
+})();
+</script>
+</div>
+<script src="char.js"></script>
+<script src="s5.js"></script>
+</body>
+</html>

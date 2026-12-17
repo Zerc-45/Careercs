@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сезон 5 · Клатч 1v3</title>
+<link rel="stylesheet" href="s5.css">
+</head>
+<body>
+<div class="wrap">
+<div class="scene">1 на 3. Стадия молчит. Ты стоишь у AWP-спавна, дальше — только голова и руки.</div><div class="mini" id="mg4"></div><script>MG.reaction('mg4', function(ok,avg){
+  var msg=document.getElementById('mg4msg');
+  if(ok){s5add('conf',3);msg.textContent='Три хедшота за четыре секунды. Стадия стоит. Hyperion в шоке. Map 3 твой — 13:9.';}
+  else{msg.textContent='Раунд уходит в их сторону. Map 3 — 13:11, но ты перетерпел. Map 4 — снова твой, и серия 3:1.';}
+  document.getElementById('nav4').style.display='block';
+},420);</script><div class="stat" id="mg4msg" style="min-height:44px"></div><div class="nav" id="nav4" style="display:none"><a class="btn" href="s5_10.html">Итог титула →</a></div>
+</div>
+<script src="char.js"></script>
+<script src="s5.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сезон 5 · RMR</title>
+<link rel="stylesheet" href="s5.css">
+</head>
+<body>
+<div class="wrap">
+<div class="scene">RMR, Копенгаген. Бой за слот на мейджор. Лучшие 16 команд Европы, и вы — одна из них.</div><div class="npc"><img src="https://img-cdn.hltv.org/playerbodyshot/_s6UUQ4E92xw1uSWWCafsK.png?bg=3e4c54&h=800&ixlib=java-2.1.0&rect=121%2C4%2C467%2C467&w=800&s=1090c9b5f9659309bc2a00a5ae226dac" alt="Марк"><div><div class="npcname">Марк</div><div class="npcrole">капитан</div></div></div><div class="line"><span class="who">Марк::</span> Решающий раунд. Match point у нас. Один клатч — и мы на мейдже. Не трясись, я знаю, что умеешь.</div><div class="mini" id="mg5"></div><script>MG.aim('mg5', function(ok,hits){
+  var msg=document.getElementById('mg5msg');
+  if(ok){s5set('rmr',true);s5add('conf',2);msg.textContent='12 из 15. Клатч закрыт. RMR пройден — 3:0. Ты на мейдже. Марк первый тискает тебя.';}
+  else{s5set('rmr',false);msg.textContent='Слегка мажешь — но команда дожимает. RMR пройден, 3:1. «Файн», — кивает Марк. Мейджор всё равно твой.';}
+  document.getElementById('nav5').style.display='block';
+},12);</script><div class="stat" id="mg5msg" style="min-height:44px"></div><div class="nav" id="nav5" style="display:none"><a class="btn" href="s5_14.html">Жеребьёвка →</a></div>
+</div>
+<script src="char.js"></script>
+<script src="s5.js"></script>
+</body>
+</html>

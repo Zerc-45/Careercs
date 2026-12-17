@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сезон 5 · Тесты</title>
+<link rel="stylesheet" href="s5.css">
+</head>
+<body>
+<div class="wrap">
+<div class="scene">Утро. Тренерская комната. Кепа ставит перед тобой планшет с программой тестов.</div><div class="npc"><div class="emo">☕</div><div><div class="npcname">Кепа</div><div class="npcrole">тренер</div></div></div><div class="line"><span class="who">Кепа::</span> Тир-1 отличается от тир-2 на десятые доли секунды. Покажи, что у тебя с ними порядок.</div><div class="mini" id="mg1"></div><script>MG.reaction('mg1', function(ok,avg){
+  if(ok){s5set('reaction_good',true);document.getElementById('mgmsg').textContent='Кепа кивает: «Порядок. Даю тебе слот в старте». Confidence +';}
+  else{document.getElementById('mgmsg').textContent='Кепа хмурится: «Мы ещё поработаем над этим». Слот в старте всё равно твой — пока.';}
+  document.getElementById('nav1').style.display='block';
+},480);</script><div class="stat" id="mgmsg" style="min-height:44px"></div><div class="nav" id="nav1" style="display:none"><a class="btn" href="s5_04.html">Дальше →</a></div>
+</div>
+<script src="char.js"></script>
+<script src="s5.js"></script>
+</body>
+</html>

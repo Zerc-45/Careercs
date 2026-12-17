@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сезон 5 · Финал</title>
+<link rel="stylesheet" href="s5.css">
+</head>
+<body>
+<div class="wrap">
+<div class="scene">Конфетти падают на арену в Куала-Лумпуре. Кубок в руках. Твоя фамилия — в истории мейджоров. Первый мейджор в карьере — и он твой.</div><div class="npc"><img src="https://img-cdn.hltv.org/playerbodyshot/JFOeo3DP-Jj6p6KbhW7Je2.png?ixlib=java-2.1.0&s=37509b0d6fb01ac0131147e15fafeb4c" alt="Дэн"><div><div class="npcname">Дэн</div><div class="npcrole">энтри-фрагер</div></div></div><div class="line"><span class="who">Дэн::</span> Обнимаемся. Без слов. Потом — пиво. Потом — спать. Потом — следующий мейджор.</div><div class="npc"><img src="https://img-cdn.hltv.org/playerbodyshot/x9Gb7sY1Z1RGubuce0h-be.png?ixlib=java-2.1.0&w=400&s=3f15a57f8de2fafdfc1f2eca97345797" alt="Лукас"><div><div class="npcname">Лукас</div><div class="npcrole">снайпер</div></div></div><div class="line"><span class="who">Лукас::</span> Знаешь, что смешно? Полтора года назад ты играл квалификации Кубка Кургана. А теперь держишь кубок мейджа. Не растеряй это чувство.</div><div class="npc"><img src="https://img-cdn.hltv.org/playerbodyshot/_s6UUQ4E92xw1uSWWCafsK.png?bg=3e4c54&h=800&ixlib=java-2.1.0&rect=121%2C4%2C467%2C467&w=800&s=1090c9b5f9659309bc2a00a5ae226dac" alt="Марк"><div><div class="npcname">Марк</div><div class="npcrole">капитан</div></div></div><div class="line"><span class="who">Марк::</span> Гордился тобой в тот день на балконе. Говорил: «кто-то из вас станет звездой». Я тогда не знал, что стану говорить это в микрофон на весь стадион.</div><div class="scene">Телефон вибрирует. Агент: «Поздравляю. Кстати, есть разговор на завтра. Довольно интересный». — Скриншот: письмо от топ-1 клуба мира.</div><div class="scene">Сезон 6 ждёт. Но это уже другая история.</div><h2>Итоги сезона</h2><div class="stat">Клуб: <span class="tn"></span></div><div class="stat">Fall Open: 🏆 чемпион</div><div class="stat">RMR: пройден</div><div class="stat">Мейджор (Куала-Лумпур): 🏆 чемпион</div><div class="stat">Показатель уверенности: {CONF}</div><div class="nav"><a class="btn" href="index.html">← На главную</a></div>
+</div>
+<script src="char.js"></script>
+<script src="s5.js"></script>
+<script>
+(function(){
+  var c = 0;
+  try{ c = (JSON.parse(localStorage.getItem('s5stats')||'{}').conf)||0; }catch(e){}
+  document.body.innerHTML = document.body.innerHTML.replace('{CONF}', (c>=8?'★★★ — железные нервы':(c>=5?'★★ — уверенный сезон':'★ — сезон через характер')));
+})();
+</script></body>
+</html>

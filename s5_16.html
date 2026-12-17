@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сезон 5 · Мейджор · День 2</title>
+<link rel="stylesheet" href="s5.css">
+</head>
+<body>
+<div class="wrap">
+<div class="scene">День второй. Aurora — 2-0, вы — 2-0. Матч-поинт. Их лучший игрок — топ-5 мира по статистике сезона. И он один остался на карте.</div><div class="npc"><img src="https://img-cdn.hltv.org/playerbodyshot/x9Gb7sY1Z1RGubuce0h-be.png?ixlib=java-2.1.0&w=400&s=3f15a57f8de2fafdfc1f2eca97345797" alt="Лукас"><div><div class="npcname">Лукас</div><div class="npcrole">снайпер</div></div></div><div class="line"><span class="who">Лукас::</span> Я его вытяну с угла. Но тебе надо быть точным. Одно движение — либо вы на 3-0, либо вы в адской группе на 2-1.</div><div class="mini" id="mg7"></div><script>MG.reaction('mg7', function(ok,avg){
+  var msg=document.getElementById('mg7msg');
+  if(ok){s5set('swiss','3-0');msg.textContent='Выстрел в голову. Лукас орет в тимспике так, что микрофон клиппует. 3-0. Прямой слот в плей-офф.';}
+  else{s5set('swiss','3-1');msg.textContent='Раунд уходит в их сторону, но до этого вы всё равно забрали карту. Итог швейцарки — 3-1. Плей-офф, но сложнее путь.';}
+  document.getElementById('nav7').style.display='block';
+},400);</script><div class="stat" id="mg7msg" style="min-height:44px"></div><div class="nav" id="nav7" style="display:none"><a class="btn" href="s5_17.html">Итоги швейцарки →</a></div>
+</div>
+<script src="char.js"></script>
+<script src="s5.js"></script>
+</body>
+</html>

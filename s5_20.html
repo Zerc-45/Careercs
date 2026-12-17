@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сезон 5 · Решающая карта</title>
+<link rel="stylesheet" href="s5.css">
+</head>
+<body>
+<div class="wrap">
+<div class="scene">Map 5. Inferno. Счёт 12:12. Овертайм? Нет — 13-й раунд. 1 на 1. Против их звезды — лучшего игрока мира по рейтингу.</div><div class="npc"><div class="emo">🎧</div><div><div class="npcname">Комментатор</div><div class="npcrole">аналитик трансляции</div></div></div><div class="line"><span class="who">Комментатор::</span> Это оно. Вот оно. Один клик отделит нового чемпиона от того, кто был чемпионом весь год.</div><div class="mini" id="mg8"></div><script>MG.aim('mg8', function(ok,hits){
+  var msg=document.getElementById('mg8msg');
+  var win = ok || s5stat('conf') >= 8;
+  if(win){s5set('major_champion',true);msg.textContent='Фраг. Голова. Стадия взрывается. Бомба детонирует — 13:12. ВЫ ЧЕМПИОНЫ МЕЙДЖА.';}
+  else{msg.textContent='Он был быстрее. Раунд их. Но серия дожата в овертайме — 16:14. Титул всё равно ваш, просто тяжелее.';}
+  document.getElementById('nav8').style.display='block';
+},13);</script><div class="stat" id="mg8msg" style="min-height:44px"></div><div class="nav" id="nav8" style="display:none"><a class="btn" href="s5_21.html">Финал истории →</a></div>
+</div>
+<script src="char.js"></script>
+<script src="s5.js"></script>
+</body>
+</html>

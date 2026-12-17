@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сезон 5 · Fall Open · Матч 1</title>
+<link rel="stylesheet" href="s5.css">
+</head>
+<body>
+<div class="wrap">
+<div class="scene">Первый LAN сезона: Fall Open, Прага. Группа A. Первый соперник — Ravens, середняк, но дома у них публика.</div><div class="npc"><img src="https://img-cdn.hltv.org/playerbodyshot/JFOeo3DP-Jj6p6KbhW7Je2.png?ixlib=java-2.1.0&s=37509b0d6fb01ac0131147e15fafeb4c" alt="Дэн"><div><div class="npcname">Дэн</div><div class="npcrole">энтри-фрагер</div></div></div><div class="line"><span class="who">Дэн::</span> Пистолетный — не промазать бы. Кепа, что играем? Форс или эко?</div><h2>Пистолетный раунд</h2><a class="btn" href="s5_05.html" onclick="s5add('conf',1)">Форс-бай — бьём наглостью</a><a class="btn" href="s5_05.html" onclick="s5set('eco',1)">Смок-эко — играем в долгую</a><div class="scene">Раунды идут вразнобой, 12:11 на твоей стороне. Раунд-поинт. И тут — 1 на 2, бомба у тебя.</div><div class="line"><span class="who">Кепа::</span> Спокойно. Два есть. Ты один. Найди того, кто сгорит первым.</div><div class="mini" id="mg2"></div><script>MG.aim('mg2', function(ok,hits){
+  var msg=document.getElementById('mg2msg');
+  if(ok){s5add('conf',2);msg.textContent='1 на 2 закрыт! Стадия орёт. Комментаторы уже ищут твой ник в поисковике.';}
+  else{msg.textContent='Не вытянул клатч. Раунд слит, но карта всё равно твоя — 13:11. Дэн хлопает по плечу.';}
+  document.getElementById('nav2').style.display='block';
+},10);</script><div class="stat" id="mg2msg" style="min-height:44px"></div><div class="nav" id="nav2" style="display:none"><a class="btn" href="s5_06.html">Матч 2 →</a></div>
+</div>
+<script src="char.js"></script>
+<script src="s5.js"></script>
+</body>
+</html>
