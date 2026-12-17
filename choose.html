@@ -1,73 +1,32 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Создание профиля</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Выбор аватара</title>
+    <style>
+        .avaopt {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="top"><span class="badge">СТАРТ</span></div>
-  <h1>Создание профиля</h1>
-  
-  <p class="dim">Это имя и аватар будут видны во всех четырёх сезонах — в диалогах, в профилях и на табло.</p>
-  <h2>Ник</h2>
-  <input type="text" id="nick" placeholder="Введи ник…" maxlength="16">
-  <h2>Аватар</h2>
-  <div class="avas">
-    <img 
-    src="https://img-cdn.hltv.org/playerbodyshot/JFOeo3DP-Jj6p6KbhW7Je2.png?ixlib=java-2.1.0&s=37509b0d6fb01ac01351147e15fafeb4c" 
-    alt="Аватар игрока" 
-    class="avaopt"
-    data-ava="player"
-    width="100"
-    height="100"
->
+    <h1>Выберите свой аватар</h1>
     
-    <img
-    src="https://img-cdn.hltv.org/playerbodyshot/x9Gb7sY1Z1RGubuce0h-be.png?ixlib=java-2.1.0&w=400&s=3f15a57f8de2fafdfc1f2eca97345797"
-    alt="Аватар игрока"
-    class="avaopt"
-    data-ava="player2"
-    width="100"
-    height="100"
->
-
-    <img
-    src="https://img-cdn.hltv.org/playerbodyshot/_s6UUQ4E92xw1uSWWCafsK.png?bg=3e4c54&h=800&ixlib=java-2.1.0&rect=121%2C4%2C467%2C467&w=800&s=1090c9b5f9659309bc2a00a5ae226dac"
-    alt="Аватар игрока"
-    class="avaopt"
-    data-ava="player3"
-    width="100"
-    height="100"
->
-
-  </div>
-  <div class="btns">
-    <a class="btn primary" href="#" id="save">Сохранить и начать</a>
-  </div>
-<script>
-var picked = '🦊';
-document.querySelectorAll('.avaopt').forEach(function(el){
-  el.addEventListener('click', function(){
-    document.querySelectorAll('.avaopt').forEach(function(x){ x.classList.remove('sel'); });
-    el.classList.add('sel'); picked = el.dataset.ava;
-  });
-});
-document.getElementById('save').addEventListener('click', function(e){
-  e.preventDefault();
-  var n = document.getElementById('nick').value.trim() || 'fane';
-  try{ localStorage.setItem('cs2profile', JSON.stringify({nick:n, ava:picked})); }catch(err){}
-  location.href = 's1_00.html';
-});
-</script>
-
-  <div class="btns">
-      <a class="btn primary" href="profile.html">Посмотреть профиль</a>
+    <div class="avatar-container">
+        <img class="avaopt" data-ava="player" src="https://img-cdn.hltv.org/playerbodyshot/JFOeo3DP-Jj6p6KbhW7Je2.png?ixlib=java-2.1.0&s=37509b0d6fb01ac0131147e15fafeb4c" alt="Аватар 1" width="100" height="100">
+        
+        <img class="avaopt" data-ava="player2" src="https://img-cdn.hltv.org/playerbodyshot/x9Gb7sY1Z1RGubuce0h-be.png?ixlib=java-2.1.0&w=400&s=3f15a57f8de2fafdfc1f2eca97345797" alt="Аватар 2" width="100" height="100">
+        
+        <img class="avaopt" data-ava="player3" src="https://img-cdn.hltv.org/playerbodyshot/_s6UUQ4E92xw1uSWWCafsK.png?bg=3e4c54&h=800&ixlib=java-2.1.0&rect=121%2C4%2C467%2C467&w=800&s=1090c9b5f9659309bc2a00a5ae226dac" alt="Аватар 3" width="100" height="100">
     </div>
-  
-</div>
-<script src="char.js"></script>
+
+    <script src="char.js"></script>
+</body>
+</html>
+
 </body>
 </html>
