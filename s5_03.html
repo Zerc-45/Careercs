@@ -1,26 +1,63 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Сезон 5 · Тесты</title>
-<link rel="stylesheet" href="s5.css">
+    <meta charset="UTF-8">
+    <title>Сезон 5 - Тесты</title>
+    <!-- Стили и подключения -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></div>
 </head>
 <body>
-<div class="wrap">
-<div class="scene">Утро. Тренерская комната. Кепа ставит перед тобой планшет с программой тестов.</div><div class="npc"><div class="emo">☕</div><div><div class="npcname">Кепа</div><div class="npcrole">тренер</div></div></div><div class="line"><span class="who">Кепа::</span> Тир-1 отличается от тир-2 на десятые доли секунды. Покажи, что у тебя с ними порядок.</div><div class="mini" id="mg1"></div><script>MG.reaction('mg1', function(ok,avg){
-  if(ok){s5set('reaction_good',true);document.getElementById('mgmsg').textContent='Кепа кивает: «Порядок. Даю тебе слот в старте». Confidence +';}
-  else{document.getElementById('mgmsg').textContent='Кепа хмурится: «Мы ещё поработаем над этим». Слот в старте всё равно твой — пока.';}
-  document.getElementById('nav1').style.display='block';
-},480);</script><div class="stat" id="mgmsg" style="min-height:44px"></div><div class="nav" id="nav1" style="display:none"><a class="btn" href="s5_04.html">Дальше →</a></div>
-</div>
-  <a href="s5_04.html" class="chapter-button">
-  <div class="chapter-card">
-    <div class="chapter-number">4</div>
-    <div class="chapter-title">Продолжение тестов</div>
-  </div>
-</a>
-<script src="char.js"></script>
-<script src="s5.js"></script>
+    <div class="scene">
+        <div class="dialog">
+            <div class="speaker">
+                <img src="img/coach.png" alt="Тренер">
+                <h3>Тренер</h3>
+            </div>
+            <p>Пришло время тестов. Ты готов показать свой уровень?</p>
+        </div>
+
+        <!-- Мини-игра -->
+        <div class="minigame" id="reactionTest">
+            <h2>Тест реакции</h2>
+            <div class="test-area">
+                <!-- Здесь логика мини-игры -->
+                <button onclick="startTest()">Начать тест</button>
+                <div id="result"></div>
+            </div>
+        </div>
+
+        <!-- Результаты теста -->
+        <div class="test-results" style="display:none;">
+            <h3>Результаты:</h3>
+            <p id="testScore"></p>
+        </div>
+
+        <!-- Кнопки перехода -->
+        <div class="choices">
+            <a href="s5_04.html" class="choice-btn">Продолжить</a>
+        </div>
+    </div>
+
+    <!-- Скрипт для мини-игры -->
+    <script>
+        let score = 0;
+        let timer;
+
+        function startTest() {
+            document.querySelector('.test-area').style.display = 'none';
+            document.querySelector('.test-results').style.display = 'block';
+            
+            // Пример простой логики теста
+            score = Math.floor(Math.random() * 100); // случайный результат
+            document.getElementById('testScore').innerText = `Ваш результат: ${score} мс`;
+            
+            // Если результат хороший - переход на следующую сцену
+            if (score < 180) {
+                window.location.href = 's5_04.html';
+            }
+        }
+    </script>
 </body>
 </html>
+ 
